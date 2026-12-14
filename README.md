@@ -57,4 +57,4 @@ The HUD tracks deaths for the current page session. Select **Try again** or pres
 
 Run `node --check game.js` and `node --check audio.js` for syntax checks if Node.js is installed. Open the game in a browser to verify gameplay changes.
 
-See [CHANGELOG.md](CHANGELOG.md) for the development history.
+See [CHANGELOG.md](CHANGELOG.md) for the development history. See [PROMPTS.md](PROMPTS.md) for the original prompts.
