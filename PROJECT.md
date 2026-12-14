@@ -1,6 +1,6 @@
 # Sisyphus Electronic Liberation Front
 
-[Play S.E.L.F. in your browser](https://andyzhou3042.github.io/Sisyphus-Ascent/Sisyphus%20ver3%20-%20Downhill.html)
+[Play S.E.L.F. in your browser](https://andyzhou3042.github.io/Sisyphus-Electronic-Liberation-Front/Sisyphus%20ver3%20-%20Downhill.html)
 
 Sisyphus Electronic Liberation Front (S.E.L.F.) is a 2D cyberpunk platformer that combines uphill movement, rocket-assisted jumps, and close combat. Each main course offers a lower route through ground patrols and a faster upper route through narrow platforms and drone fire.
 
